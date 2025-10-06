@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio | [SUJIT KUMAR MALLA]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1f2937', 
+                        'secondary': '#f97316',
+                        'text-base': '#e5e7eb',
+                        'card-bg': '#374151',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-primary text-text-base font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-primary/95 backdrop-blur-sm shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-2xl font-bold tracking-tight text-secondary">
+                    [PORTFOLIO]
+                </a>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-text-base hover:text-secondary transition duration-300">About</a>
+                    <a href="#skills" class="text-text-base hover:text-secondary transition duration-300">Skills</a>
+                    <a href="#projects" class="text-text-base hover:text-secondary transition duration-300">Projects</a>
+                    <a href="#contact" class="text-text-base hover:text-secondary transition duration-300">Contact</a>
+                </nav>
+
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg hover:bg-card-bg transition duration-300">
+                    <i data-lucide="menu" class="w-6 h-6 text-text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-primary shadow-2xl">
+            <nav class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-text-base hover:bg-card-bg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium text-text-base hover:bg-card-bg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Skills</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-text-base hover:bg-card-bg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Projects</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-text-base hover:bg-card-bg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="pt-20 pb-28 text-center bg-primary">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <img src="images/abc.jpg"
+                    alt="Profile Picture Placeholder"
+                    class="w-56 h-56 rounded-full mx-auto mb-6 object-cover border6 border-secondary shadow-xl"
+                >
+                <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tight mb-4">
+                    Hello, I'm <span class="text-secondary">[Sujit Malla]</span>
+                </h1>
+                <p class="text-xl sm:text-2xl text-gray-400 mb-8">
+                    A Full-Stack Developer passionate about building robust and user-centric web applications.
+                </p>
+                <a href="https://github.com/sujitkumarmalla" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-primary bg-secondary hover:bg-orange-600 transition duration-300 shadow-xl transform hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-card-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-secondary">About Me</h2>
+                <div class="max-w-4xl mx-auto text-lg leading-relaxed text-gray-300 space-y-6">
+                    <p>
+                        I am a dedicated web developer with over 1 years of experience creating dynamic and responsive solutions. My expertise spans across front-end technologies like HTML, CSS, and modern JavaScript frameworks, as well as back-end development using Node.js and various database systems.
+                    </p>
+                    <p>
+                        I believe in clean code, robust testing, and continuous learning. When I'm not coding, I enjoy contributing to open-source projects and exploring new development methodologies. I'm always looking for opportunities to tackle challenging problems and build impactful digital experiences.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20 bg-primary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-secondary">Technical Skills</h2>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-6xl mx-auto">
+                    <div class="p-6 bg-card-bg rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                        <i data-lucide="layout-grid" class="w-8 h-8 text-secondary mx-auto mb-3"></i>
+                        <p class="text-xl font-semibold">HTML5/CSS3</p>
+                    </div>
+                    <div class="p-6 bg-card-bg rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                        <i data-lucide="code" class="w-8 h-8 text-secondary mx-auto mb-3"></i>
+                        <p class="text-xl font-semibold">JavaScript (ES6+)</p>
+                    </div>
+                    <div class="p-6 bg-card-bg rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                        <i data-lucide="atom" class="w-8 h-8 text-secondary mx-auto mb-3"></i>
+                        <p class="text-xl font-semibold">AI/ML</p>
+                    </div>
+                    <div class="p-6 bg-card-bg rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                        <i data-lucide="server" class="w-8 h-8 text-secondary mx-auto mb-3"></i>
+                        <p class="text-xl font-semibold">JAVA AWT</p>
+                    </div>
+                    <div class="p-6 bg-card-bg rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                        <i data-lucide="database" class="w-8 h-8 text-secondary mx-auto mb-3"></i>
+                        <p class="text-xl font-semibold">Databases (SQL/NoSQL)</p>
+                    </div>
+                    <div class="p-6 bg-card-bg rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                        <i data-lucide="git-branch" class="w-8 h-8 text-secondary mx-auto mb-3"></i>
+                        <p class="text-xl font-semibold">Git & GitHub</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20 bg-card-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-secondary">Featured Projects</h2>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-primary rounded-xl shadow-2xl overflow-hidden transform transition duration-500 hover:shadow-secondary/50 hover:scale-[1.02]">
+                        <img src="images/tic-tac-toe-scaled.jpg" alt="Project 1 Mockup" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2 text-secondary">TIC-TOC-TOE</h3>
+                            <p class="text-gray-400 mb-4">A fully responsive tic-toc-toe site built using html,css,js .</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">HTML</span>
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">CSS</span>
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">JavaScript</span>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/sujitkumarmalla/TIC-TOC-TOE-GAME-USING-HTML-CSS-JS.git" target="_blank" class="flex items-center text-text-base hover:text-secondary transition duration-300">
+                                    <i data-lucide="link" class="w-4 h-4 mr-1"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/sujitkumarmalla/TIC-TOC-TOE-GAME-USING-HTML-CSS-JS.git" target="_blank" class="flex items-center text-text-base hover:text-secondary transition duration-300">
+                                    <i data-lucide="github" class="w-4 h-4 mr-1"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-primary rounded-xl shadow-2xl overflow-hidden transform transition duration-500 hover:shadow-secondary/50 hover:scale-[1.02]">
+                        <img src="images/MicrosoftTeams-image-246-1024x599.jpg" alt="Project 2 Mockup" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2 text-secondary">SMART-ATTENDANCE-SYSTEM-USING-ML</h3>
+                            <p class="text-gray-400 mb-4">A real time student based attendance system project using machine learning.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">ML</span>
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">KNN</span>
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">STREAMLIT</span>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/sujitkumarmalla/SMART-ATTENDACE-SYSTEM-USING-MACHINE-LEARNING.git" target="_blank" class="flex items-center text-text-base hover:text-secondary transition duration-300">
+                                    <i data-lucide="link" class="w-4 h-4 mr-1"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/sujitkumarmalla/SMART-ATTENDACE-SYSTEM-USING-MACHINE-LEARNING.git" target="_blank" class="flex items-center text-text-base hover:text-secondary transition duration-300">
+                                    <i data-lucide="github" class="w-4 h-4 mr-1"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-primary rounded-xl shadow-2xl overflow-hidden transform transition duration-500 hover:shadow-secondary/50 hover:scale-[1.02]">
+                        <img src="images/infsoft-isometric-SmartParking-EN.jpg" alt="Parking Lot Project Mockup" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2 text-secondary">PARKING LOT MANAGEMENT SYSTEM</h3>
+                            <p class="text-gray-400 mb-4">A management application for parking lots built using Java AWT, demonstrating OOP principles and GUI interfaces.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">Java</span>
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">AWT/Swing</span>
+                                <span class="bg-card-bg text-sm font-medium px-3 py-1 rounded-full border border-secondary">OOP</span>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/sujitkumarmalla/parking_lot_management_system.git" target="_blank" class="flex items-center text-text-base hover:text-secondary transition duration-300">
+                                    <i data-lucide="link" class="w-4 h-4 mr-1"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/sujitkumarmalla/parking_lot_management_system.git" target="_blank" class="flex items-center text-text-base hover:text-secondary transition duration-300">
+                                    <i data-lucide="github" class="w-4 h-4 mr-1"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-primary">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-secondary">Get In Touch</h2>
+
+                <div class="flex flex-col lg:flex-row gap-8">
+                    <div class="bg-card-bg p-8 rounded-xl shadow-2xl lg:w-2/3">
+                        <p class="text-center text-lg text-gray-300 mb-6">Send me a direct message or connect instantly using my QR code.</p>
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-text-base mb-1">Name</label>
+                                <input type="text" id="name" name="name" required
+                                        class="w-full px-4 py-2 border border-gray-600 rounded-lg bg-primary focus:border-secondary focus:ring focus:ring-secondary/50 transition duration-300 text-text-base">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-text-base mb-1">Email</label>
+                                <input type="email" id="email" name="email" required
+                                        class="w-full px-4 py-2 border border-gray-600 rounded-lg bg-primary focus:border-secondary focus:ring focus:ring-secondary/50 transition duration-300 text-text-base">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-text-base mb-1">Message</label>
+                                <textarea id="message" name="message" rows="4" required
+                                            class="w-full px-4 py-2 border border-gray-600 rounded-lg bg-primary focus:border-secondary focus:ring focus:ring-secondary/50 transition duration-300 text-text-base"></textarea>
+                            </div>
+                            <button type="submit"
+                                    class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-primary bg-secondary hover:bg-orange-600 transition duration-300 shadow-lg transform hover:scale-[1.01]">
+                                Send Message
+                            </button>
+                        </form>
+                        <p id="contact-message" class="mt-4 text-center text-green-400 hidden">Thank you for your message! I'll be in touch soon.</p>
+                    </div>
+
+                    <div class="bg-card-bg p-8 rounded-xl shadow-2xl lg:w-1/3 flex flex-col justify-center items-center text-center">
+                        <h3 class="text-xl font-bold mb-4 text-secondary">Scan to Connect Instantly</h3>
+                        <div class="w-48 h-48 mb-6 bg-primary p-2 rounded-lg border-4 border-secondary shadow-inner">
+                            <img src="images/connectme2.jpg" alt="Contact QR Code" class="w-full h-full object-contain">
+                        </div>
+                        <p class="text-sm text-gray-400">Scan this code with your phone camera to quickly save my contact information or open a chat.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 mt-10">
+                    <a href="mailto:sujitmalla000@gmail.com" class="text-gray-400 hover:text-secondary transition duration-300 flex items-center">
+                        <i data-lucide="mail" class="w-5 h-5 mr-2"></i> sujitmalla000@gmail.com
+                    </a>
+                    <a href="tel:9348795837" class="text-gray-400 hover:text-secondary transition duration-300 flex items-center">
+                        <i data-lucide="phone" class="w-5 h-5 mr-2"></i> 9348795837
+                    </a>
+                    <!-- <a href="https://wapd.me/qr/SHSD5K3SL3IWEP1" target="_blank" class="text-gray-400 hover:text-secondary transition duration-300 flex items-center">
+                        <i data-lucide="message-square" class="w-5 h-5 mr-2"></i> WhatsApp
+                    </a> -->
+                    <a href="www.linkedin.com/in/sujit-kumar-malla-b83248294" target="_blank" class="text-gray-400 hover:text-secondary transition duration-300 flex items-center">
+                        <i data-lucide="linkedin" class="w-5 h-5 mr-2"></i> LinkedIn
+                    </a>
+                    <a href="https://www.instagram.com/_.mr._.sonu._18?igsh=eGh5Ym01anF2bXJu" target="_blank" class="text-gray-400 hover:text-secondary transition duration-300 flex items-center">
+                        <i data-lucide="instagram" class="w-5 h-5 mr-2"></i> Instagram
+                    </a>
+                    <a href="https://github.com/sujitkumarmalla" target="_blank" class="text-gray-400 hover:text-secondary transition duration-300 flex items-center">
+                        <i data-lucide="github" class="w-5 h-5 mr-2"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-primary/95 border-t border-gray-700 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            <p>&copy; 2024 Sujit Kumar Malla. All rights reserved. | Built with HTML, Tailwind CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            
+            const icon = mobileMenuButton.querySelector('i');
+            const isMenuOpen = !mobileMenu.classList.contains('hidden');
+            if (isMenuOpen) {
+                icon.setAttribute('data-lucide', 'x');
+            } else {
+                icon.setAttribute('data-lucide', 'menu');
+            }
+            
+            lucide.createIcons();
+        });
+
+
+        
+        const contactForm = document.getElementById('contact-form');
+        const contactMessage = document.getElementById('contact-message');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault(); 
+            
+          
+            console.log('Form Submitted!');
+            console.log('Name:', document.getElementById('name').value);
+            console.log('Email:', document.getElementById('email').value);
+            console.log('Message:', document.getElementById('message').value);
+
+            
+            contactForm.reset();
+            contactMessage.classList.remove('hidden');
+
+          
+            setTimeout(() => {
+                contactMessage.classList.add('hidden');
+            }, 5000);
+        });
+
+     
+        window.onload = function() {
+            lucide.createIcons();
+        };
+
+    </script>
+</body>
+</html>

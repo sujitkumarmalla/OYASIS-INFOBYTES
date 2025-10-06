@@ -1,0 +1,39 @@
+/* Custom Background Animation for the Body - GLASS MORPHISM THEME */
+.custom-background-animation {
+    background-color: #1A1D2E; /* Base deep blue */
+    
+    /* Use strong radial gradients for a vibrant, clean background blur */
+    background-image: 
+        /* Main focus (Teal) */
+        radial-gradient(circle at 70% 30%, rgba(0, 184, 148, 0.4) 0%, transparent 40%),
+        /* Secondary focus (Blue) */
+        radial-gradient(circle at 30% 70%, rgba(76, 122, 244, 0.4) 0%, transparent 40%);
+
+    background-size: 200% 200%; 
+    
+    /* Apply a slow, graceful panning animation */
+    animation: glass-pan 25s ease infinite alternate; 
+}
+
+/* Keyframes for the slow, large background movement */
+@keyframes glass-pan {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+/* Style for the select dropdown to ensure better appearance */
+#unit-select {
+    /* Set the arrow to the accent blue color */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%234C7AF4' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+    padding-right: 2.5rem; /* Add space for the custom arrow */
+    
+    /* Text color for the dropdown is dark for contrast on the light glass background */
+    color: #1A1D2E; 
+}

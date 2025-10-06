@@ -1,0 +1,149 @@
+ :root {
+            --bg-dark: #0f172a;       /* Equivalent to Slate 900 */
+            --primary-dark: #1e293b;  /* Equivalent to Slate 800 */
+            --accent-blue: #6366f1;   /* Equivalent to Indigo 500 */
+            --text-light: #f3f4f6;    /* Near white */
+            --text-secondary: #9ca3af; /* Gray 400 */
+            --border-color: #334155;  /* Slate 700 */
+        }
+
+        /* Base Body Styling and Scrollbar */
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            padding: 1rem; /* p-4 */
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Custom scrollbar styling */
+        body::-webkit-scrollbar { width: 8px; }
+        body::-webkit-scrollbar-thumb { background-color: var(--accent-blue); border-radius: 20px; }
+        body::-webkit-scrollbar-track { background-color: var(--bg-dark); }
+
+        /* Main Container (.max-w-4xl, .mx-auto, padding, shadow, rounded) */
+        .tribute-card {
+            max-width: 56rem; /* Equivalent to max-w-4xl */
+            margin: 2rem auto; /* my-8, mx-auto */
+            background-color: var(--primary-dark);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3); /* shadow-2xl */
+            border-radius: 0.75rem; /* rounded-xl */
+            overflow: hidden;
+            padding: 1.5rem; /* p-6 */
+            border: 1px solid var(--border-color);
+        }
+
+        /* Header Styling */
+        header { text-align: center; margin-bottom: 2.5rem; }
+        header h1 {
+            font-size: 3rem; /* text-5xl (will be adjusted for sm) */
+            font-weight: 800; /* font-extrabold */
+            color: var(--accent-blue);
+            line-height: 1.1;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.25rem; /* text-xl */
+            color: var(--text-secondary);
+            font-style: italic;
+            font-family: 'Georgia', serif;
+            font-weight: 300;
+        }
+
+        /* Image and Quote Section (for mobile/default) */
+        .intro-section { margin-bottom: 2.5rem; }
+
+        /* Image Styling */
+        .image-container {
+            flex-shrink: 0;
+            margin-bottom: 1.5rem;
+        }
+        .image-container img {
+            border-radius: 0.5rem; /* rounded-lg */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2); /* shadow-xl */
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border: 4px solid var(--accent-blue);
+            transition: transform 0.5s;
+        }
+        .image-container img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Blockquote Styling */
+        blockquote {
+            font-size: 1.5rem; /* text-2xl */
+            font-style: italic;
+            color: #d1d5db; /* Gray 300 */
+            border-left: 4px solid var(--accent-blue);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Section Styling */
+        .content-section {
+            margin-bottom: 2rem;
+            padding: 1.5rem; /* p-6 */
+            background-color: #1f2937; /* Slate 800, slightly darker than primary-dark */
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* shadow-lg */
+        }
+        .content-section h2 {
+            font-size: 1.875rem; /* text-3xl */
+            font-weight: 700; /* font-bold */
+            color: var(--accent-blue);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .content-section p {
+            font-size: 1.125rem; /* text-lg */
+            color: #d1d5db; /* Gray 300 */
+            margin-bottom: 1rem;
+        }
+        .content-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Footer Styling */
+        footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+        footer p {
+            font-size: 0.875rem; /* text-sm */
+            color: #6b7280; /* Gray 500 */
+        }
+
+        /* --- Media Queries for Responsiveness (Tablet/Desktop - equivalent to Tailwind's 'md' and 'sm') --- */
+
+        @media (min-width: 640px) { /* sm breakpoint */
+            body {
+                padding: 2rem; /* sm:p-8 */
+            }
+            .tribute-card {
+                padding: 2.5rem; /* sm:p-10 */
+            }
+            header h1 {
+                font-size: 3.75rem; /* sm:text-6xl */
+            }
+        }
+
+        @media (min-width: 768px) { /* md breakpoint */
+            .intro-section {
+                display: flex;
+                gap: 2rem; /* md:space-x-8 */
+            }
+            .image-container {
+                width: 33.3333%; /* md:w-1/3 */
+                margin-bottom: 0;
+            }
+            .adoration-content {
+                width: 66.6666%; /* md:w-2/3 */
+            }
+        }
